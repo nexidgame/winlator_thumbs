@@ -1,1 +1,122 @@
-{"version": 1, "updatedMs": 0, "games": []}
+{
+ "version": 1,
+ "updatedMs": 1796879781713,
+ "games": [
+  {
+   "title": "Cyberpunk 2077",
+   "year": 0,
+   "steam": 1091500,
+   "sgdb": 0,
+   "aliases": [],
+   "exe": [],
+   "cover": "https://cdn2.steamgriddb.com/grid/c6968496aefd1fd703d861ad79691bcf.jpg",
+   "thumb": "https://cdn2.steamgriddb.com/thumb/c6968496aefd1fd703d861ad79691bcf.jpg",
+   "src": "Cyberpunk 2077 | steam:1091500"
+  },
+  {
+   "title": "Elden Ring",
+   "year": 0,
+   "steam": 1245620,
+   "sgdb": 0,
+   "aliases": [],
+   "exe": [],
+   "cover": "https://cdn2.steamgriddb.com/grid/f5ed13775a70b09a08ffcf0fbecb9efd.png",
+   "thumb": "https://cdn2.steamgriddb.com/thumb/f5ed13775a70b09a08ffcf0fbecb9efd.jpg",
+   "src": "Elden Ring | steam:1245620"
+  },
+  {
+   "title": "Ghost of Tsushima DIRECTOR'S CUT",
+   "year": 0,
+   "steam": 2215430,
+   "sgdb": 0,
+   "aliases": [
+    "Ghost of Tsushima"
+   ],
+   "exe": [],
+   "cover": "https://cdn2.steamgriddb.com/grid/aef8b09dd1858faf6b64bfe9524ad3d0.png",
+   "thumb": "https://cdn2.steamgriddb.com/thumb/aef8b09dd1858faf6b64bfe9524ad3d0.jpg",
+   "src": "Ghost of Tsushima DIRECTOR'S CUT | steam:2215430 | alias:Ghost of Tsushima"
+  },
+  {
+   "title": "God of War",
+   "year": 0,
+   "steam": 1593500,
+   "sgdb": 0,
+   "aliases": [
+    "God of War 2018"
+   ],
+   "exe": [],
+   "cover": "https://cdn2.steamgriddb.com/grid/43b1902dcea79e92a04ac2b5b738d0a4.png",
+   "thumb": "https://cdn2.steamgriddb.com/thumb/43b1902dcea79e92a04ac2b5b738d0a4.jpg",
+   "src": "God of War | steam:1593500 | alias:God of War 2018"
+  },
+  {
+   "title": "Grand Theft Auto V",
+   "year": 0,
+   "steam": 271590,
+   "sgdb": 0,
+   "aliases": [
+    "GTA V",
+    "GTA 5"
+   ],
+   "exe": [],
+   "cover": "https://cdn2.steamgriddb.com/grid/b955184660f6c017452092680006fc6c.png",
+   "thumb": "https://cdn2.steamgriddb.com/thumb/b955184660f6c017452092680006fc6c.jpg",
+   "src": "Grand Theft Auto V | steam:271590 | alias:GTA V;GTA 5"
+  },
+  {
+   "title": "Hades",
+   "year": 0,
+   "steam": 1145360,
+   "sgdb": 0,
+   "aliases": [],
+   "exe": [],
+   "cover": "https://cdn2.steamgriddb.com/grid/9ea6a76568f749f117172eaf365d7b21.png",
+   "thumb": "https://cdn2.steamgriddb.com/thumb/9ea6a76568f749f117172eaf365d7b21.jpg",
+   "src": "Hades | steam:1145360"
+  },
+  {
+   "title": "Need for Speed: Most Wanted",
+   "year": 2005,
+   "steam": 0,
+   "sgdb": 5258915,
+   "aliases": [
+    "NFS Most Wanted",
+    "NFSMW",
+    "Need for Speed Most Wanted 2005"
+   ],
+   "exe": [
+    "speed.exe"
+   ],
+   "cover": "https://cdn2.steamgriddb.com/grid/6fdb8f7d90e975d5d19959a0fcebf123.png",
+   "thumb": "https://cdn2.steamgriddb.com/thumb/6fdb8f7d90e975d5d19959a0fcebf123.jpg",
+   "src": "Need for Speed: Most Wanted | year:2005 | exe:speed.exe | alias:NFS Most Wanted;NFSMW;Need for Speed Most Wanted 2005"
+  },
+  {
+   "title": "Red Dead Redemption 2",
+   "year": 0,
+   "steam": 1174180,
+   "sgdb": 0,
+   "aliases": [
+    "RDR2"
+   ],
+   "exe": [],
+   "cover": "https://cdn2.steamgriddb.com/grid/788e5d0b7d1ee74170101de1d04b4e9b.png",
+   "thumb": "https://cdn2.steamgriddb.com/thumb/788e5d0b7d1ee74170101de1d04b4e9b.jpg",
+   "src": "Red Dead Redemption 2 | steam:1174180 | alias:RDR2"
+  },
+  {
+   "title": "Transformers: Devastation",
+   "year": 0,
+   "steam": 0,
+   "sgdb": 6134,
+   "aliases": [
+    "Transformers Devastation"
+   ],
+   "exe": [],
+   "cover": "https://cdn2.steamgriddb.com/grid/0fd8ca319dbf4b78b3101967aae46922.jpg",
+   "thumb": "https://cdn2.steamgriddb.com/thumb/0fd8ca319dbf4b78b3101967aae46922.jpg",
+   "src": "Transformers: Devastation | alias:Transformers Devastation"
+  }
+ ]
+}
