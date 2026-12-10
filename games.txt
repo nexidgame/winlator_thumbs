@@ -17,3 +17,8 @@ Cyberpunk 2077 | steam:1091500
 Elden Ring | steam:1245620
 Hades | steam:1145360
 Grand Theft Auto V | steam:271590 | alias:GTA V;GTA 5
+Need for Speed: Most Wanted | year:2012 | exe:nfs13.exe | alias:Need for Speed Most Wanted 2012;NFS Most Wanted 2012
+Far Cry 3 | year:2012 | exe:farcry3.exe;farcry3_d3d11.exe | alias:FarCry 3
+The Amazing Spider-Man 2 | year:2014 | alias:The Amazing Spiderman 2;Amazing Spiderman 2
+Call of Duty: Modern Warfare 3 | year:2011 | exe:iw5sp.exe;iw5mp.exe | alias:Modern Warfare 3;COD MW3;MW3
+NARUTO X BORUTO Ultimate Ninja STORM CONNECTIONS | year:2023 | alias:Naruto Connections;Naruto Storm Connections
