@@ -1,0 +1,19 @@
+# Daftar game untuk katalog cover. Satu game per baris.
+# Format:  Judul | steam:APPID | sgdb:ID | year:TAHUN | exe:file.exe;file2.exe | alias:Nama Lain;Nama Lain 2
+# Hanya Judul yang wajib. Pilihan lain (dipisah tanda |) boleh dipakai sebagian:
+#   steam:  appid Steam (paling akurat untuk game Steam; angka di URL toko Steam)
+#   sgdb:   ID game di steamgriddb.com (angka di URL .../game/12345) - untuk memaksa game yang benar
+#   year:   tahun rilis, membedakan versi (mis. NFS Most Wanted 2005 vs 2012)
+#   exe:    nama exe yang KHAS (jangan "game.exe"/"launcher.exe"), dipakai aplikasi untuk mengenali game
+#   alias:  nama lain yang mungkin dipakai sebagai nama folder / shortcut
+# Baris yang diawali # diabaikan.
+
+Need for Speed: Most Wanted | year:2005 | exe:speed.exe | alias:NFS Most Wanted;NFSMW;Need for Speed Most Wanted 2005
+Transformers: Devastation | alias:Transformers Devastation
+Red Dead Redemption 2 | steam:1174180 | alias:RDR2
+God of War | steam:1593500 | alias:God of War 2018
+Ghost of Tsushima DIRECTOR'S CUT | steam:2215430 | alias:Ghost of Tsushima
+Cyberpunk 2077 | steam:1091500
+Elden Ring | steam:1245620
+Hades | steam:1145360
+Grand Theft Auto V | steam:271590 | alias:GTA V;GTA 5
