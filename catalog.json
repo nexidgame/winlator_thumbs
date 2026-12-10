@@ -1,7 +1,25 @@
 {
  "version": 1,
- "updatedMs": 1796879781713,
+ "updatedMs": 1796880280289,
  "games": [
+  {
+   "title": "Call of Duty: Modern Warfare 3",
+   "year": 2011,
+   "steam": 0,
+   "sgdb": 10029,
+   "aliases": [
+    "Modern Warfare 3",
+    "COD MW3",
+    "MW3"
+   ],
+   "exe": [
+    "iw5sp.exe",
+    "iw5mp.exe"
+   ],
+   "cover": "https://cdn2.steamgriddb.com/grid/bc82f78c576857c00790cf03b99dd109.png",
+   "thumb": "https://cdn2.steamgriddb.com/thumb/bc82f78c576857c00790cf03b99dd109.jpg",
+   "src": "Call of Duty: Modern Warfare 3 | year:2011 | exe:iw5sp.exe;iw5mp.exe | alias:Modern Warfare 3;COD MW3;MW3"
+  },
   {
    "title": "Cyberpunk 2077",
    "year": 0,
@@ -23,6 +41,22 @@
    "cover": "https://cdn2.steamgriddb.com/grid/f5ed13775a70b09a08ffcf0fbecb9efd.png",
    "thumb": "https://cdn2.steamgriddb.com/thumb/f5ed13775a70b09a08ffcf0fbecb9efd.jpg",
    "src": "Elden Ring | steam:1245620"
+  },
+  {
+   "title": "Far Cry 3",
+   "year": 2012,
+   "steam": 0,
+   "sgdb": 2262,
+   "aliases": [
+    "FarCry 3"
+   ],
+   "exe": [
+    "farcry3.exe",
+    "farcry3_d3d11.exe"
+   ],
+   "cover": "https://cdn2.steamgriddb.com/grid/9107d5a265bb6b0fe070bda1eb2b40c4.png",
+   "thumb": "https://cdn2.steamgriddb.com/thumb/9107d5a265bb6b0fe070bda1eb2b40c4.jpg",
+   "src": "Far Cry 3 | year:2012 | exe:farcry3.exe;farcry3_d3d11.exe | alias:FarCry 3"
   },
   {
    "title": "Ghost of Tsushima DIRECTOR'S CUT",
@@ -76,6 +110,20 @@
    "src": "Hades | steam:1145360"
   },
   {
+   "title": "NARUTO X BORUTO Ultimate Ninja STORM CONNECTIONS",
+   "year": 2023,
+   "steam": 0,
+   "sgdb": 5392261,
+   "aliases": [
+    "Naruto Connections",
+    "Naruto Storm Connections"
+   ],
+   "exe": [],
+   "cover": "https://cdn2.steamgriddb.com/grid/aba6073eff7d33aacc7ae947861a5d06.jpg",
+   "thumb": "https://cdn2.steamgriddb.com/thumb/aba6073eff7d33aacc7ae947861a5d06.jpg",
+   "src": "NARUTO X BORUTO Ultimate Ninja STORM CONNECTIONS | year:2023 | alias:Naruto Connections;Naruto Storm Connections"
+  },
+  {
    "title": "Need for Speed: Most Wanted",
    "year": 2005,
    "steam": 0,
@@ -93,6 +141,22 @@
    "src": "Need for Speed: Most Wanted | year:2005 | exe:speed.exe | alias:NFS Most Wanted;NFSMW;Need for Speed Most Wanted 2005"
   },
   {
+   "title": "Need for Speed: Most Wanted",
+   "year": 2012,
+   "steam": 0,
+   "sgdb": 38250,
+   "aliases": [
+    "Need for Speed Most Wanted 2012",
+    "NFS Most Wanted 2012"
+   ],
+   "exe": [
+    "nfs13.exe"
+   ],
+   "cover": "https://cdn2.steamgriddb.com/grid/f0bf078cb95ab8d8dc81e7706e50badb.png",
+   "thumb": "https://cdn2.steamgriddb.com/thumb/f0bf078cb95ab8d8dc81e7706e50badb.jpg",
+   "src": "Need for Speed: Most Wanted | year:2012 | exe:nfs13.exe | alias:Need for Speed Most Wanted 2012;NFS Most Wanted 2012"
+  },
+  {
    "title": "Red Dead Redemption 2",
    "year": 0,
    "steam": 1174180,
@@ -104,6 +168,20 @@
    "cover": "https://cdn2.steamgriddb.com/grid/788e5d0b7d1ee74170101de1d04b4e9b.png",
    "thumb": "https://cdn2.steamgriddb.com/thumb/788e5d0b7d1ee74170101de1d04b4e9b.jpg",
    "src": "Red Dead Redemption 2 | steam:1174180 | alias:RDR2"
+  },
+  {
+   "title": "The Amazing Spider-Man 2",
+   "year": 2014,
+   "steam": 0,
+   "sgdb": 3546,
+   "aliases": [
+    "The Amazing Spiderman 2",
+    "Amazing Spiderman 2"
+   ],
+   "exe": [],
+   "cover": "https://cdn2.steamgriddb.com/grid/a1cf0dea55fffcf5a578f0e5fa4db0a4.png",
+   "thumb": "https://cdn2.steamgriddb.com/thumb/a1cf0dea55fffcf5a578f0e5fa4db0a4.jpg",
+   "src": "The Amazing Spider-Man 2 | year:2014 | alias:The Amazing Spiderman 2;Amazing Spiderman 2"
   },
   {
    "title": "Transformers: Devastation",
