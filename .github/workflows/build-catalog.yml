@@ -1,0 +1,44 @@
+name: Build cover catalog
+
+on:
+  push:
+    branches: [ main, master ]
+    paths: [ games.txt, scripts/build_catalog.py ]
+  schedule:
+    - cron: "0 3 * * 1"          # tiap Senin: coba lagi game yang belum ketemu
+  workflow_dispatch:
+    inputs:
+      refresh:
+        description: "Ambil ulang semua cover"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Bangun catalog.json
+        env:
+          SGDB_API_KEY: ${{ secrets.SGDB_API_KEY }}
+        run: python scripts/build_catalog.py ${{ inputs.refresh && '--refresh' || '' }}
+
+      - name: Simpan bila berubah
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add catalog.json
+          if git diff --cached --quiet; then
+            echo "Tidak ada perubahan."
+          else
+            git commit -m "Update catalog.json"
+            git push
+          fi
