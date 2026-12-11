@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedMs": 1796970321447,
+ "updatedMs": 1796974394759,
  "games": [
   {
    "title": "Call of Duty: Modern Warfare 3",
@@ -108,6 +108,23 @@
    "cover": "https://cdn2.steamgriddb.com/grid/9ea6a76568f749f117172eaf365d7b21.png",
    "thumb": "https://cdn2.steamgriddb.com/thumb/9ea6a76568f749f117172eaf365d7b21.jpg",
    "src": "Hades | steam:1145360"
+  },
+  {
+   "title": "NARUTO SHIPPUDEN Ultimate Ninja STORM 4",
+   "year": 2016,
+   "steam": 0,
+   "sgdb": 6671,
+   "aliases": [
+    "Naruto Storm 4",
+    "Naruto Ultimate Ninja Storm 4",
+    "NSUNS4"
+   ],
+   "exe": [
+    "nsuns4.exe"
+   ],
+   "cover": "https://cdn2.steamgriddb.com/grid/2e6e525fe0a8c20828859c8eae1c767a.png",
+   "thumb": "https://cdn2.steamgriddb.com/thumb/2e6e525fe0a8c20828859c8eae1c767a.jpg",
+   "src": "NARUTO SHIPPUDEN Ultimate Ninja STORM 4 | year:2016 | exe:nsuns4.exe | alias:Naruto Storm 4;Naruto Ultimate Ninja Storm 4;NSUNS4"
   },
   {
    "title": "NARUTO X BORUTO Ultimate Ninja STORM CONNECTIONS",
