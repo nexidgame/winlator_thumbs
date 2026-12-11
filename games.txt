@@ -22,4 +22,4 @@ Far Cry 3 | year:2012 | exe:farcry3.exe;farcry3_d3d11.exe | alias:FarCry 3
 The Amazing Spider-Man 2 | year:2014 | alias:The Amazing Spiderman 2;Amazing Spiderman 2
 Call of Duty: Modern Warfare 3 | year:2011 | exe:iw5sp.exe;iw5mp.exe | alias:Modern Warfare 3;COD MW3;MW3
 NARUTO X BORUTO Ultimate Ninja STORM CONNECTIONS | year:2023 | alias:Naruto Connections;Naruto Storm Connections
-Split/Second | year:2010 | exe:splitsecond.exe | alias:SplitSecond;Split Second;Split Second Velocity
+Split Second | year:2010 | exe:splitsecond.exe | alias:SplitSecond;Split/Second;Split Second Velocity
