@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedMs": 1796880280289,
+ "updatedMs": 1796970321447,
  "games": [
   {
    "title": "Call of Duty: Modern Warfare 3",
@@ -168,6 +168,23 @@
    "cover": "https://cdn2.steamgriddb.com/grid/788e5d0b7d1ee74170101de1d04b4e9b.png",
    "thumb": "https://cdn2.steamgriddb.com/thumb/788e5d0b7d1ee74170101de1d04b4e9b.jpg",
    "src": "Red Dead Redemption 2 | steam:1174180 | alias:RDR2"
+  },
+  {
+   "title": "Split Second",
+   "year": 2010,
+   "steam": 0,
+   "sgdb": 4478,
+   "aliases": [
+    "SplitSecond",
+    "Split/Second",
+    "Split Second Velocity"
+   ],
+   "exe": [
+    "splitsecond.exe"
+   ],
+   "cover": "https://cdn2.steamgriddb.com/grid/326a8c055c0d04f5b06544665d8bb3ea.png",
+   "thumb": "https://cdn2.steamgriddb.com/thumb/326a8c055c0d04f5b06544665d8bb3ea.jpg",
+   "src": "Split Second | year:2010 | exe:splitsecond.exe | alias:SplitSecond;Split/Second;Split Second Velocity"
   },
   {
    "title": "The Amazing Spider-Man 2",
