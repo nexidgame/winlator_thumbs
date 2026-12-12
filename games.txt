@@ -24,3 +24,4 @@ Call of Duty: Modern Warfare 3 | year:2011 | exe:iw5sp.exe;iw5mp.exe | alias:Mod
 NARUTO X BORUTO Ultimate Ninja STORM CONNECTIONS | year:2023 | alias:Naruto Connections;Naruto Storm Connections
 Split Second | year:2010 | exe:splitsecond.exe | alias:SplitSecond;Split/Second;Split Second Velocity
 NARUTO SHIPPUDEN Ultimate Ninja STORM 4 | year:2016 | exe:nsuns4.exe | alias:Naruto Storm 4;Naruto Ultimate Ninja Storm 4;NSUNS4
+LEGO Marvel Super Heroes | steam:249130 | year:2013 | alias:LEGO Marvel Superheroes;Lego Marvel;LEGO Marvel Super-Heroes
