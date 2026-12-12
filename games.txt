@@ -25,3 +25,8 @@ NARUTO X BORUTO Ultimate Ninja STORM CONNECTIONS | year:2023 | alias:Naruto Conn
 Split Second | year:2010 | exe:splitsecond.exe | alias:SplitSecond;Split/Second;Split Second Velocity
 NARUTO SHIPPUDEN Ultimate Ninja STORM 4 | year:2016 | exe:nsuns4.exe | alias:Naruto Storm 4;Naruto Ultimate Ninja Storm 4;NSUNS4
 LEGO Marvel Super Heroes | steam:249130 | year:2013 | alias:LEGO Marvel Superheroes;Lego Marvel;LEGO Marvel Super-Heroes
+Pro Evolution Soccer 2017 | steam:456610 | year:2016 | alias:PES 2017;PES2017;Pro Evolution Soccer 17
+Batman: Arkham Origins Blackgate | steam:267490 | year:2014 | alias:Batman Arkham Origins Blackgate;Arkham Origins Blackgate;Blackgate;Batman Arkham Origins Blackgate Deluxe Edition
+JoJo's Bizarre Adventure: All-Star Battle | year:2013 | alias:JoJos Bizarre Adventure All Star Battle;JoJo All Star Battle;JoJo's All Star Battle;JoJo ASB
+Devil May Cry 4 | steam:45700 | year:2008 | exe:devilmaycry4_dx9.exe;devilmaycry4_dx10.exe | alias:DMC4;Devil May Cry 4 2008
+Devil May Cry 4 Special Edition | steam:329050 | year:2015 | exe:devilmaycry4specialedition.exe | alias:DMC4SE;DMC4 Special Edition;Devil May Cry 4: Special Edition
