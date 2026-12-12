@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedMs": 1796974394759,
+ "updatedMs": 1797042703648,
  "games": [
   {
    "title": "Call of Duty: Modern Warfare 3",
@@ -108,6 +108,21 @@
    "cover": "https://cdn2.steamgriddb.com/grid/9ea6a76568f749f117172eaf365d7b21.png",
    "thumb": "https://cdn2.steamgriddb.com/thumb/9ea6a76568f749f117172eaf365d7b21.jpg",
    "src": "Hades | steam:1145360"
+  },
+  {
+   "title": "LEGO Marvel Super Heroes",
+   "year": 2013,
+   "steam": 249130,
+   "sgdb": 0,
+   "aliases": [
+    "LEGO Marvel Superheroes",
+    "Lego Marvel",
+    "LEGO Marvel Super-Heroes"
+   ],
+   "exe": [],
+   "cover": "https://cdn2.steamgriddb.com/grid/e1f4fd6d0118b7b0797d7c1a0007b80a.png",
+   "thumb": "https://cdn2.steamgriddb.com/thumb/e1f4fd6d0118b7b0797d7c1a0007b80a.jpg",
+   "src": "LEGO Marvel Super Heroes | steam:249130 | year:2013 | alias:LEGO Marvel Superheroes;Lego Marvel;LEGO Marvel Super-Heroes"
   },
   {
    "title": "NARUTO SHIPPUDEN Ultimate Ninja STORM 4",
