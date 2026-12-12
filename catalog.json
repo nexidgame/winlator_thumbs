@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updatedMs": 1797042703648,
+ "updatedMs": 1797044398713,
  "games": [
+  {
+   "title": "Batman: Arkham Origins Blackgate",
+   "year": 2014,
+   "steam": 267490,
+   "sgdb": 0,
+   "aliases": [
+    "Batman Arkham Origins Blackgate",
+    "Arkham Origins Blackgate",
+    "Blackgate",
+    "Batman Arkham Origins Blackgate Deluxe Edition"
+   ],
+   "exe": [],
+   "cover": "https://cdn2.steamgriddb.com/grid/a4dec48f1b1179a90b86a17774786fde.png",
+   "thumb": "https://cdn2.steamgriddb.com/thumb/a4dec48f1b1179a90b86a17774786fde.png",
+   "src": "Batman: Arkham Origins Blackgate | steam:267490 | year:2014 | alias:Batman Arkham Origins Blackgate;Arkham Origins Blackgate;Blackgate;Batman Arkham Origins Blackgate Deluxe Edition"
+  },
   {
    "title": "Call of Duty: Modern Warfare 3",
    "year": 2011,
@@ -30,6 +46,40 @@
    "cover": "https://cdn2.steamgriddb.com/grid/c6968496aefd1fd703d861ad79691bcf.jpg",
    "thumb": "https://cdn2.steamgriddb.com/thumb/c6968496aefd1fd703d861ad79691bcf.jpg",
    "src": "Cyberpunk 2077 | steam:1091500"
+  },
+  {
+   "title": "Devil May Cry 4",
+   "year": 2008,
+   "steam": 45700,
+   "sgdb": 0,
+   "aliases": [
+    "DMC4",
+    "Devil May Cry 4 2008"
+   ],
+   "exe": [
+    "devilmaycry4_dx9.exe",
+    "devilmaycry4_dx10.exe"
+   ],
+   "cover": "https://cdn2.steamgriddb.com/grid/56b243b3743a2cf37cd9ec8e759c73e2.jpg",
+   "thumb": "https://cdn2.steamgriddb.com/thumb/56b243b3743a2cf37cd9ec8e759c73e2.jpg",
+   "src": "Devil May Cry 4 | steam:45700 | year:2008 | exe:devilmaycry4_dx9.exe;devilmaycry4_dx10.exe | alias:DMC4;Devil May Cry 4 2008"
+  },
+  {
+   "title": "Devil May Cry 4 Special Edition",
+   "year": 2015,
+   "steam": 329050,
+   "sgdb": 0,
+   "aliases": [
+    "DMC4SE",
+    "DMC4 Special Edition",
+    "Devil May Cry 4: Special Edition"
+   ],
+   "exe": [
+    "devilmaycry4specialedition.exe"
+   ],
+   "cover": "https://cdn2.steamgriddb.com/grid/4fba470f08d2de3e2d876e75afe66b8d.jpg",
+   "thumb": "https://cdn2.steamgriddb.com/thumb/4fba470f08d2de3e2d876e75afe66b8d.jpg",
+   "src": "Devil May Cry 4 Special Edition | steam:329050 | year:2015 | exe:devilmaycry4specialedition.exe | alias:DMC4SE;DMC4 Special Edition;Devil May Cry 4: Special Edition"
   },
   {
    "title": "Elden Ring",
@@ -110,6 +160,22 @@
    "src": "Hades | steam:1145360"
   },
   {
+   "title": "JoJo's Bizarre Adventure: All-Star Battle",
+   "year": 2013,
+   "steam": 0,
+   "sgdb": 5245670,
+   "aliases": [
+    "JoJos Bizarre Adventure All Star Battle",
+    "JoJo All Star Battle",
+    "JoJo's All Star Battle",
+    "JoJo ASB"
+   ],
+   "exe": [],
+   "cover": "https://cdn2.steamgriddb.com/grid/91ce5b36b20d9cf27bc678e3ce515765.png",
+   "thumb": "https://cdn2.steamgriddb.com/thumb/91ce5b36b20d9cf27bc678e3ce515765.png",
+   "src": "JoJo's Bizarre Adventure: All-Star Battle | year:2013 | alias:JoJos Bizarre Adventure All Star Battle;JoJo All Star Battle;JoJo's All Star Battle;JoJo ASB"
+  },
+  {
    "title": "LEGO Marvel Super Heroes",
    "year": 2013,
    "steam": 249130,
@@ -187,6 +253,21 @@
    "cover": "https://cdn2.steamgriddb.com/grid/f0bf078cb95ab8d8dc81e7706e50badb.png",
    "thumb": "https://cdn2.steamgriddb.com/thumb/f0bf078cb95ab8d8dc81e7706e50badb.jpg",
    "src": "Need for Speed: Most Wanted | year:2012 | exe:nfs13.exe | alias:Need for Speed Most Wanted 2012;NFS Most Wanted 2012"
+  },
+  {
+   "title": "Pro Evolution Soccer 2017",
+   "year": 2016,
+   "steam": 456610,
+   "sgdb": 0,
+   "aliases": [
+    "PES 2017",
+    "PES2017",
+    "Pro Evolution Soccer 17"
+   ],
+   "exe": [],
+   "cover": "https://cdn2.steamgriddb.com/grid/8f7f669a486043d5913d0ffc2d54170a.png",
+   "thumb": "https://cdn2.steamgriddb.com/thumb/8f7f669a486043d5913d0ffc2d54170a.jpg",
+   "src": "Pro Evolution Soccer 2017 | steam:456610 | year:2016 | alias:PES 2017;PES2017;Pro Evolution Soccer 17"
   },
   {
    "title": "Red Dead Redemption 2",
